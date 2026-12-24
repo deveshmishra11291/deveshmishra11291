@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Devesh Mishra — Full-Stack Builder, Python Engineer, AppSec and AI-Agent Tooling">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e17"/>
+      <stop offset="52%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowIndigo" cx="84%" cy="76%" r="52%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowAmber" cx="56%" cy="10%" r="36%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="318" rx="18" ry="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Background -->
+    <rect x="0" y="0" width="1200" height="320" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#grid)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glowCyan)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glowIndigo)"/>
+    <rect x="0" y="0" width="1200" height="320" fill="url(#glowAmber)"/>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="1200" height="3.5" fill="url(#accentLine)"/>
+
+    <!-- Top chrome row -->
+    <text x="52" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#64748b" letter-spacing="0.4">~/deveshmishra11291</text>
+
+    <!-- Status pill -->
+    <rect x="954" y="29" width="196" height="28" rx="14" fill="#0f291e" stroke="#166534" stroke-width="1"/>
+    <circle cx="974" cy="43" r="4" fill="#22c55e">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="987" y="47.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#86efac">Shipping &amp; Open to PRs</text>
+
+    <!-- Left Hero Copy -->
+    <text x="50" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="url(#nameGrad)" letter-spacing="-1.2">Devesh Mishra</text>
+
+    <text x="52" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#93c5fd">Full-Stack Builder  ·  Python Engineer  ·  AppSec &amp; AI Tooling</text>
+
+    <text x="52" y="201" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" fill="#94a3b8">Building software, data pipelines &amp; security guardrails that hold up past the demo.</text>
+
+    <!-- Bottom Discipline Pills -->
+    <g transform="translate(52, 240)">
+      <rect x="0" y="0" width="90" height="32" rx="8" fill="#1e293b" fill-opacity="0.88" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="45" y="20.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#7dd3fc">Python</text>
+
+      <rect x="102" y="0" width="136" height="32" rx="8" fill="#1e293b" fill-opacity="0.88" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="170" y="20.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#c7d2fe">React &amp; Next.js</text>
+
+      <rect x="250" y="0" width="104" height="32" rx="8" fill="#1e293b" fill-opacity="0.88" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="302" y="20.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#fcd34d">Data / ETL</text>
+
+      <rect x="366" y="0" width="136" height="32" rx="8" fill="#1e293b" fill-opacity="0.88" stroke="#34d399" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="434" y="20.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#6ee7b7">AppSec &amp; OSS</text>
+
+      <rect x="514" y="0" width="110" height="32" rx="8" fill="#1e293b" fill-opacity="0.88" stroke="#64748b" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="569" y="20.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#cbd5e1">C++ / CV</text>
+    </g>
+
+    <!-- Right-side miniature code card -->
+    <g transform="translate(740, 86)">
+      <rect x="0" y="0" width="410" height="190" rx="12" fill="#090d16" fill-opacity="0.92" stroke="#273248" stroke-width="1.2"/>
+      <!-- Window header -->
+      <rect x="0" y="0" width="410" height="30" rx="12" fill="#111827" fill-opacity="0.95"/>
+      <rect x="0" y="18" width="410" height="12" fill="#111827" fill-opacity="0.95"/>
+      <line x1="0" y1="30" x2="410" y2="30" stroke="#1f2937" stroke-width="1"/>
+      <circle cx="16" cy="15" r="4.5" fill="#f87171"/>
+      <circle cx="31" cy="15" r="4.5" fill="#fbbf24"/>
+      <circle cx="46" cy="15" r="4.5" fill="#34d399"/>
+      <text x="64" y="19" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#94a3b8">profile.py</text>
+
+      <!-- Syntax-highlighted Python snippet -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+        <text x="20" y="56"><tspan fill="#c084fc">dev</tspan><tspan fill="#e2e8f0"> = {</tspan></text>
+        <text x="36" y="79"><tspan fill="#7dd3fc">"focus"</tspan><tspan fill="#e2e8f0">:  [</tspan><tspan fill="#86efac">"Full-Stack"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">"Python"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">"AppSec"</tspan><tspan fill="#e2e8f0">],</tspan></text>
+        <text x="36" y="102"><tspan fill="#7dd3fc">"python"</tspan><tspan fill="#e2e8f0">: [</tspan><tspan fill="#86efac">"pandas"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">"pytest"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#86efac">"OpenCV"</tspan><tspan fill="#e2e8f0">],</tspan></text>
+        <text x="36" y="125"><tspan fill="#7dd3fc">"oss"</tspan><tspan fill="#e2e8f0">:    [</tspan><tspan fill="#fcd34d">"DefectDojo"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#fcd34d">"garak"</tspan><tspan fill="#e2e8f0">, </tspan><tspan fill="#fcd34d">"acurl"</tspan><tspan fill="#e2e8f0">],</tspan></text>
+        <text x="36" y="148"><tspan fill="#7dd3fc">"motto"</tspan><tspan fill="#e2e8f0">:  </tspan><tspan fill="#86efac">"survive edge cases"</tspan></text>
+        <text x="20" y="171"><tspan fill="#e2e8f0">}</tspan></text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="18" ry="18" fill="none" stroke="#2a3548" stroke-width="1.5"/>
+</svg>
